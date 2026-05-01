@@ -1,15 +1,15 @@
-# Property & Utility Meter Data Analysis 🏢⚡
+# Property & Utility Meter Data Analysis 
 
 This project is a comprehensive data analysis assignment focused on evaluating utility consumption across various properties. By integrating multiple datasets—ranging from property details to specific meter readings—this project demonstrates how to merge, clean, and analyze relational data using Python to extract meaningful insights about building energy or utility usage.
 
-## 👤 Author
+## Author
 * **Name:** German Eduardo Meins Aguila
 * **Student ID:** NF1028738
 *(Note: This was developed as part of a Python Group Assignment).*
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 The repository contains the main analysis notebook and four relational datasets:
 
@@ -21,7 +21,7 @@ The repository contains the main analysis notebook and four relational datasets:
 
 ---
 
-## 🚀 Key Objectives & Analysis
+##  Key Objectives & Analysis
 
 ### 1. Data Integration (Merging & Joining)
 * Combining relational data from four distinct CSV files using common keys (like Property ID or Meter ID).
